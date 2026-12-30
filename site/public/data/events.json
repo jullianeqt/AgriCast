@@ -1,0 +1,32 @@
+[
+  {
+    "start": "2025-09-01",
+    "end": "2025-12-31",
+    "label": "Import ban on regular and well-milled rice",
+    "source_url": "https://ricenewstoday.com/rice-philippines-raises-import-tariff-as-market-reopens-in-2026/"
+  },
+  {
+    "start": "2026-01-01",
+    "end": null,
+    "label": "Imports resume",
+    "source_url": "https://www.fas.usda.gov/data/gain-report/2026/02/Philippines%20Implements%20Quarterly%20Rice%20Import%20Tariff%20Adjustment%20Based%20on%20International%20Price%20Triggers%20in%202026_Manila_Philippines_RP2026-0004.pdf"
+  },
+  {
+    "start": "2026-03-01",
+    "end": null,
+    "label": "Oil shock raises transport costs",
+    "source_url": "https://lewlewbiz.com/oil-shock-brings-inflation-to-4-1/"
+  },
+  {
+    "start": "2026-05-13",
+    "end": null,
+    "label": "₱50 price cap on imported 5% broken rice, for 30 days",
+    "source_url": "https://www.philstar.com/business/2026/07/09/2540771/rice-price-cap-extension-pushed-amid-lower-food-prices"
+  },
+  {
+    "start": "2026-07-01",
+    "end": null,
+    "label": "Entry of 5% broken rice stopped",
+    "source_url": "https://www.manilatimes.net/2026/07/03/business/top-business/da-to-bar-entry-of-5-broken-imported-rice/2377870"
+  }
+]

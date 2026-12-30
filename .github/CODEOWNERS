@@ -1,0 +1,18 @@
+# Add a GitHub username after each path, for example: /data/ @username
+
+# Data
+/data/
+/src/clean.py
+
+# Models
+/src/models.py
+/src/evaluate.py
+/src/export.py
+/tests/
+
+# Website
+/site/
+
+# Write-up
+/summary/
+/README.md

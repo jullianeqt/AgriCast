@@ -1,0 +1,50 @@
+[
+  {
+    "model": "naive",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.25,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 5.0,
+    "coverage80": 0.25,
+    "n": 4
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 9.0,
+    "coverage80": 0.0,
+    "n": 8
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.5,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 5.65,
+    "coverage80": 0.0,
+    "n": 4
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 10.25,
+    "coverage80": 0.0,
+    "n": 8
+  }
+]

@@ -1,0 +1,258 @@
+[
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2025-09",
+    "predicted": 41.0,
+    "low80": 39.7,
+    "high80": 42.3
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2025-09",
+    "predicted": 40.9,
+    "low80": 39.65,
+    "high80": 42.15
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2025-10",
+    "predicted": 41.0,
+    "low80": 39.4,
+    "high80": 42.6
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2025-10",
+    "predicted": 40.8,
+    "low80": 39.3,
+    "high80": 42.3
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2025-11",
+    "predicted": 41.0,
+    "low80": 39.1,
+    "high80": 42.9
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2025-11",
+    "predicted": 40.7,
+    "low80": 38.95,
+    "high80": 42.45
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2025-12",
+    "predicted": 41.0,
+    "low80": 38.8,
+    "high80": 43.2
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2025-12",
+    "predicted": 40.6,
+    "low80": 38.6,
+    "high80": 42.6
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-01",
+    "predicted": 41.0,
+    "low80": 38.5,
+    "high80": 43.5
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-01",
+    "predicted": 40.5,
+    "low80": 38.25,
+    "high80": 42.75
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-02",
+    "predicted": 41.0,
+    "low80": 38.2,
+    "high80": 43.8
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-02",
+    "predicted": 40.4,
+    "low80": 37.9,
+    "high80": 42.9
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-03",
+    "predicted": 41.0,
+    "low80": 37.9,
+    "high80": 44.1
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-03",
+    "predicted": 40.3,
+    "low80": 37.55,
+    "high80": 43.05
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-04",
+    "predicted": 41.0,
+    "low80": 37.6,
+    "high80": 44.4
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-04",
+    "predicted": 40.2,
+    "low80": 37.2,
+    "high80": 43.2
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-05",
+    "predicted": 41.0,
+    "low80": 37.3,
+    "high80": 44.7
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-05",
+    "predicted": 40.1,
+    "low80": 36.85,
+    "high80": 43.35
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-06",
+    "predicted": 41.0,
+    "low80": 37.0,
+    "high80": 45.0
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-06",
+    "predicted": 40.0,
+    "low80": 36.5,
+    "high80": 43.5
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-07",
+    "predicted": 41.0,
+    "low80": 36.7,
+    "high80": 45.3
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-07",
+    "predicted": 39.9,
+    "low80": 36.15,
+    "high80": 43.65
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-08",
+    "predicted": 41.0,
+    "low80": 36.4,
+    "high80": 45.6
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-08",
+    "predicted": 39.8,
+    "low80": 35.8,
+    "high80": 43.8
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-09",
+    "predicted": 41.0,
+    "low80": 36.1,
+    "high80": 45.9
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-09",
+    "predicted": 39.7,
+    "low80": 35.45,
+    "high80": 43.95
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-10",
+    "predicted": 41.0,
+    "low80": 35.8,
+    "high80": 46.2
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-10",
+    "predicted": 39.6,
+    "low80": 35.1,
+    "high80": 44.1
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-11",
+    "predicted": 41.0,
+    "low80": 35.5,
+    "high80": 46.5
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-11",
+    "predicted": 39.5,
+    "low80": 34.75,
+    "high80": 44.25
+  },
+  {
+    "model": "naive",
+    "test": "frozen",
+    "month": "2026-12",
+    "predicted": 41.0,
+    "low80": 35.2,
+    "high80": 46.8
+  },
+  {
+    "model": "sarima",
+    "test": "frozen",
+    "month": "2026-12",
+    "predicted": 39.4,
+    "low80": 34.4,
+    "high80": 44.4
+  }
+]

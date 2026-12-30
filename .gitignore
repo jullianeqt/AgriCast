@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+node_modules/
+.next/
+/site/out/
+.env*
+.DS_Store
+Thumbs.db
