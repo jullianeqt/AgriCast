@@ -1,7 +1,5 @@
 # AgriCast: project and website plan
 
-Dec 30, 2026 · Jim
-
 AgriCast tests whether a rice price model trained only on data up to August 2025 could have predicted prices after the import ban, measures how far off it was, and shows the result on a small public website.
 
 This is a portfolio project, due Jan 15, 2027.
@@ -10,7 +8,7 @@ This is a portfolio project, due Jan 15, 2027.
 
 **Would a model trained before the ban have seen the later price rise coming? If not, how far off was it, and what would make it better?**
 
-The target is the national average retail price of regular-milled rice, in pesos per kilo, by month. The model sees nothing after August 2025. It is scored on September 2025 to December 2026.
+The main target is the national average retail price of regular-milled rice, in pesos per kilo, by month. The same test is repeated for each region. The model sees nothing after August 2025. It is scored on September 2025 to December 2026.
 
 The project is finished when these three things exist:
 
@@ -61,6 +59,12 @@ Rules for the data step:
 - Keep the downloaded file unchanged in the repo, with its download date.
 - Record any missing month. Do not fill it silently.
 
+Rules for regions:
+
+- Take the national and regional prices from the same PSA table, with its new region codes. That table moves Cotabato City to BARMM and includes the Negros Island Region.
+- Score a region only if it has a price for every test month and enough history to train on. List any region left out, with the reason.
+- Do not average the regions to get the national price. Use PSA's own national figure.
+
 ## Model and evaluation
 
 Start with a forecast anyone can understand, then see whether anything beats it.
@@ -88,6 +92,15 @@ Compare test 1 with test 3, because both look one month ahead. A 16-month foreca
 
 A quick check with the figures above shows what to expect. Repeating August’s ₱40.43 misses September by ₱0.20, December by ₱1.06 and January by ₱2.86. It misses the mid-December 2026 price by ₱9.57.
 
+### Regions
+
+The national forecast is the main finding. The regions show where the model missed most.
+
+- Run naive and SARIMA for each region, using the frozen and normal-times tests.
+- Fit each region separately, with the same cutoff and the same rules for choosing settings.
+- Rank regions by average error in pesos per kilo. Show each region's naive error beside it, so a hard-to-predict region is not mistaken for a bad model.
+- Keep the driver model national only.
+
 ### Rules that keep the result honest
 
 - Fix the cutoff, models and scores before looking at test results.
@@ -107,12 +120,13 @@ The site is one scrolling page. A visitor with no statistics background should g
 
 | Order | Section | What it shows |
 | --- | --- | --- |
-| 1 | Opening | Logo, the finding in one sentence, and two numbers: usual error and error after the ban |
+| 1 | Opening | AgriCast logo, the finding in one sentence, and two numbers: usual error and error after the ban |
 | 2 | Main chart | Actual price against the frozen August 2025 forecast, with its 80% range |
 | 3 | Where it went wrong | Average error in each of the three periods, by model |
-| 4 | What helped | Frozen, monthly-updated and driver models side by side |
-| 5 | How we did it | Data, cutoff, models and limits, in about 150 words |
-| 6 | Footer | GitHub link, one-page PDF, data sources, team names |
+| 4 | Prices by region | A region picker with that region's actual and predicted prices, and a bar chart ranking regions by error |
+| 5 | What helped | Frozen, monthly-updated and driver models side by side |
+| 6 | How we did it | Data, cutoff, models and limits, in about 150 words |
+| 7 | Footer | GitHub link, one-page PDF, data sources, team names |
 
 ### Main chart
 
@@ -156,16 +170,18 @@ agricast/
 
 | File | Fields |
 | --- | --- |
-| `prices.json` | `month`, `actual` |
-| `forecasts.json` | `model`, `test`, `month`, `predicted`, `low80`, `high80` |
-| `metrics.json` | `model`, `test`, `period`, `mae`, `coverage80`, `n` |
+| `prices.json` | `region`, `month`, `actual` |
+| `forecasts.json` | `region`, `model`, `test`, `month`, `predicted`, `low80`, `high80` |
+| `metrics.json` | `region`, `model`, `test`, `period`, `mae`, `coverage80`, `n` |
 | `events.json` | `start`, `end`, `label`, `source_url` |
-| `meta.json` | `cutoff`, `downloaded_on`, `source_url` |
+| `meta.json` | `sample`, `cutoff`, `downloaded_on`, `source_url` |
+
+The national price uses `"region": "Philippines"`. Regions use the names in the PSA table.
 
 One forecast row, with made-up numbers:
 
 ```json
-{"model": "sarima", "test": "frozen", "month": "2026-04",
+{"region": "Philippines", "model": "sarima", "test": "frozen", "month": "2026-04",
  "predicted": 41.20, "low80": 37.90, "high80": 44.50}
 ```
 
@@ -232,9 +248,10 @@ Models and website run side by side from 4 January, once the JSON fields are agr
 
 - [ ] Create the GitHub repo and folders
 - [ ] Download the PSA cereals table and save it unchanged
-- [ ] Build `monthly.csv` for the national price
+- [ ] Build `monthly.csv` for the national price and every region
 - [ ] Check it against the monthly figures quoted in this plan
 - [ ] Agree on the JSON fields and write sample files
+- [ ] List regions with missing months and decide which ones can be scored
 
 **Done when:** one chart shows the full price history with no unexplained gaps.
 
@@ -245,6 +262,7 @@ Models and website run side by side from 4 January, once the JSON fields are agr
 - [ ] Run SARIMA through the same tests
 - [ ] Try one driver at a time, starting with diesel
 - [ ] Export the real JSON files
+- [ ] Run naive and SARIMA for each region, after the national scores are done
 
 **Done when:** one command rebuilds every score from the raw file.
 
@@ -254,6 +272,8 @@ Models and website run side by side from 4 January, once the JSON fields are agr
 - [ ] Build the main chart from sample data
 - [ ] Build the error chart, model comparison and text sections
 - [ ] Swap in the real JSON files
+- [ ] Build the region picker and regional error ranking
+- [ ] Add a version of the logo with the name AgriCast
 
 **Done when:** the page passes the publish checklist above.
 
@@ -275,19 +295,17 @@ Models and website run side by side from 4 January, once the JSON fields are agr
 
 If SARIMA is not scored by 7 January, drop the driver model. If the website is behind by 9 January, drop the model buttons. Keep the frozen forecast, the naive comparison and the main chart.
 
-## Risks and open questions
+If regional forecasts are not ready by 9 January, publish the regional actual prices without predictions.
+
+## Risks
 
 | Risk | What to do |
 | --- | --- |
 | December 2026 is not in OpenSTAT yet | End the test at November, or average the two Price Situationer rounds and label the point as provisional |
+| Some regions have missing months | Leave them out of the scores and say which ones and why |
 | Readers conclude the ban caused the whole rise | Keep the caution text next to the main chart, not only in the footer |
 | No model beats naive | Report it. That is a valid finding about how hard shocks are to predict |
 | Future data leaks into training | Automated cutoff test, run on every push |
-
-Questions for the team:
-
-- [ ] Is AgriCast the final public name? The logo has no text version yet.
-- [ ] Is the national price enough, or should regions be included?
 
 ## Sources
 

@@ -1,5 +1,6 @@
 [
   {
+    "region": "Philippines",
     "model": "naive",
     "test": "frozen",
     "period": "ban",
@@ -8,6 +9,7 @@
     "n": 4
   },
   {
+    "region": "Philippines",
     "model": "naive",
     "test": "frozen",
     "period": "rise",
@@ -16,6 +18,7 @@
     "n": 4
   },
   {
+    "region": "Philippines",
     "model": "naive",
     "test": "frozen",
     "period": "plateau",
@@ -24,6 +27,7 @@
     "n": 8
   },
   {
+    "region": "Philippines",
     "model": "sarima",
     "test": "frozen",
     "period": "ban",
@@ -32,6 +36,7 @@
     "n": 4
   },
   {
+    "region": "Philippines",
     "model": "sarima",
     "test": "frozen",
     "period": "rise",
@@ -40,10 +45,119 @@
     "n": 4
   },
   {
+    "region": "Philippines",
     "model": "sarima",
     "test": "frozen",
     "period": "plateau",
     "mae": 10.25,
+    "coverage80": 0.0,
+    "n": 8
+  },
+  {
+    "region": "Sample Region A",
+    "model": "naive",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.38,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region A",
+    "model": "naive",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 7.5,
+    "coverage80": 0.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region A",
+    "model": "naive",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 13.5,
+    "coverage80": 0.0,
+    "n": 8
+  },
+  {
+    "region": "Sample Region A",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.62,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region A",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 8.15,
+    "coverage80": 0.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region A",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 14.75,
+    "coverage80": 0.0,
+    "n": 8
+  },
+  {
+    "region": "Sample Region B",
+    "model": "naive",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.15,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region B",
+    "model": "naive",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 3.0,
+    "coverage80": 0.5,
+    "n": 4
+  },
+  {
+    "region": "Sample Region B",
+    "model": "naive",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 5.4,
+    "coverage80": 0.25,
+    "n": 8
+  },
+  {
+    "region": "Sample Region B",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "ban",
+    "mae": 0.4,
+    "coverage80": 1.0,
+    "n": 4
+  },
+  {
+    "region": "Sample Region B",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "rise",
+    "mae": 3.65,
+    "coverage80": 0.25,
+    "n": 4
+  },
+  {
+    "region": "Sample Region B",
+    "model": "sarima",
+    "test": "frozen",
+    "period": "plateau",
+    "mae": 6.65,
     "coverage80": 0.0,
     "n": 8
   }

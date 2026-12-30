@@ -2,7 +2,7 @@
 
 **Would a rice price model trained before the September 2025 import ban have seen the 2026 price rise coming?**
 
-AgriCast trains on Philippine rice prices up to August 2025, forecasts September 2025 to December 2026, and measures how far off it was in pesos per kilo.
+AgriCast trains on Philippine rice prices up to August 2025, forecasts September 2025 to December 2026, and measures how far off it was in pesos per kilo. It covers the national price and each region.
 
 > **Status:** just started. The folders and sample data are in place. The data scripts, models and website are not built yet.
 
@@ -17,10 +17,10 @@ AgriCast trains on Philippine rice prices up to August 2025, forecasts September
 
 ## How it works
 
-1. **Collect** regular-milled rice prices from the Philippine Statistics Authority (PSA).
+1. **Collect** national and regional prices of regular-milled rice from the Philippine Statistics Authority (PSA).
 2. **Train** simple forecasting models on prices up to August 2025 only.
 3. **Forecast** the 16 months from September 2025 to December 2026.
-4. **Compare** the forecasts with the actual prices.
+4. **Compare** the forecasts with the actual prices, nationally and by region.
 5. **Explain** what the models missed and what helped.
 
 ## Project structure
@@ -49,7 +49,7 @@ AgriCast/
 
 ## Sample data
 
-The prices, forecasts and scores in `site/public/data/` are **invented**. They let the website be built before the models are ready.
+The prices, forecasts and scores in `site/public/data/` are **invented**. They let the website be built before the models are ready. The regions in them, "Sample Region A" and "Sample Region B", are placeholders for the real PSA region names.
 
 | File | Contents | Real or sample |
 | --- | --- | --- |

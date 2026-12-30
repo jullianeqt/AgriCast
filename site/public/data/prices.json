@@ -1,98 +1,362 @@
 [
   {
+    "region": "Philippines",
     "month": "2025-01",
     "actual": 45.0
   },
   {
+    "region": "Philippines",
     "month": "2025-02",
     "actual": 44.5
   },
   {
+    "region": "Philippines",
     "month": "2025-03",
     "actual": 44.0
   },
   {
+    "region": "Philippines",
     "month": "2025-04",
     "actual": 43.5
   },
   {
+    "region": "Philippines",
     "month": "2025-05",
     "actual": 43.0
   },
   {
+    "region": "Philippines",
     "month": "2025-06",
     "actual": 42.5
   },
   {
+    "region": "Philippines",
     "month": "2025-07",
     "actual": 42.0
   },
   {
+    "region": "Philippines",
     "month": "2025-08",
     "actual": 41.0
   },
   {
+    "region": "Philippines",
     "month": "2025-09",
     "actual": 41.0
   },
   {
+    "region": "Philippines",
     "month": "2025-10",
     "actual": 41.0
   },
   {
+    "region": "Philippines",
     "month": "2025-11",
     "actual": 41.0
   },
   {
+    "region": "Philippines",
     "month": "2025-12",
     "actual": 42.0
   },
   {
+    "region": "Philippines",
     "month": "2026-01",
     "actual": 43.0
   },
   {
+    "region": "Philippines",
     "month": "2026-02",
     "actual": 45.0
   },
   {
+    "region": "Philippines",
     "month": "2026-03",
     "actual": 47.0
   },
   {
+    "region": "Philippines",
     "month": "2026-04",
     "actual": 49.0
   },
   {
+    "region": "Philippines",
     "month": "2026-05",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-06",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-07",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-08",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-09",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-10",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-11",
     "actual": 50.0
   },
   {
+    "region": "Philippines",
     "month": "2026-12",
     "actual": 50.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-01",
+    "actual": 51.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-02",
+    "actual": 50.25
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-03",
+    "actual": 49.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-04",
+    "actual": 48.75
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-05",
+    "actual": 48.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-06",
+    "actual": 47.25
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-07",
+    "actual": 46.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-08",
+    "actual": 45.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-09",
+    "actual": 45.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-10",
+    "actual": 45.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-11",
+    "actual": 45.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2025-12",
+    "actual": 46.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-01",
+    "actual": 48.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-02",
+    "actual": 51.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-03",
+    "actual": 54.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-04",
+    "actual": 57.0
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-05",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-06",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-07",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-08",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-09",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-10",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-11",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region A",
+    "month": "2026-12",
+    "actual": 58.5
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-01",
+    "actual": 40.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-02",
+    "actual": 40.1
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-03",
+    "actual": 39.8
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-04",
+    "actual": 39.5
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-05",
+    "actual": 39.2
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-06",
+    "actual": 38.9
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-07",
+    "actual": 38.6
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-08",
+    "actual": 38.0
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-09",
+    "actual": 38.0
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-10",
+    "actual": 38.0
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-11",
+    "actual": 38.0
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2025-12",
+    "actual": 38.6
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-01",
+    "actual": 39.2
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-02",
+    "actual": 40.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-03",
+    "actual": 41.6
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-04",
+    "actual": 42.8
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-05",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-06",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-07",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-08",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-09",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-10",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-11",
+    "actual": 43.4
+  },
+  {
+    "region": "Sample Region B",
+    "month": "2026-12",
+    "actual": 43.4
   }
 ]
